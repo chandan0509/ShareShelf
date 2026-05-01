@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Heart, Users, Truck, ShieldCheck } from "lucide-react";
+import { PublicNav } from "@/components/PublicNav";
 
 const features = [
   { icon: Heart, title: "Donate Easily", desc: "Post surplus food, clothes, and essentials in seconds." },
@@ -12,16 +13,7 @@ const features = [
 export default function Landing() {
   return (
     <div className="min-h-screen">
-      {/* Nav */}
-      <header className="border-b bg-card/80 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto flex h-16 items-center justify-between px-4">
-          <span className="text-xl font-bold text-primary">📦 ShareShelf</span>
-          <div className="flex gap-2">
-            <Button variant="ghost" asChild><Link to="/auth">Log in</Link></Button>
-            <Button asChild><Link to="/auth?tab=register">Get Started</Link></Button>
-          </div>
-        </div>
-      </header>
+      <PublicNav />
 
       {/* Hero */}
       <section className="container mx-auto px-4 py-24 text-center">

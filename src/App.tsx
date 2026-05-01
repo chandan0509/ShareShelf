@@ -8,6 +8,10 @@ import { ProtectedRoute } from "@/components/ProtectedRoute";
 import { DashboardLayout } from "@/components/DashboardLayout";
 import Landing from "./pages/Landing";
 import Auth from "./pages/Auth";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
 import Dashboard from "./pages/Dashboard";
 import PostDonation from "./pages/PostDonation";
 import MyDonations from "./pages/MyDonations";
@@ -40,6 +44,10 @@ const App = () => (
           <Routes>
             <Route path="/" element={<AuthRedirect><Landing /></AuthRedirect>} />
             <Route path="/auth" element={<AuthRedirect><Auth /></AuthRedirect>} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
+            <Route path="/reset-password" element={<ResetPassword />} />
             <Route
               path="/dashboard/*"
               element={

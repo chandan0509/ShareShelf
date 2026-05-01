@@ -59,3 +59,60 @@ npm install
 
 # Step 4: Start development server
 npm run dev
+
+---
+
+## 📸 Results & Screenshots
+
+### 👤 Donor View
+
+#### 🏠 Home Page
+![Home](images/home.png)
+
+#### 📦 Post Donation
+![Post Donation](images/post_donation.png)
+
+#### 📋 My Donations
+![My Donations](images/my_donations.png)
+
+#### 📊 Dashboard
+![Dashboard](images/dashboard.png)
+
+
+---
+
+### 🚚 Volunteer View
+
+#### 📋 Available Tasks
+![Available Tasks](images/vol_tasks.png)
+
+#### 📝 My Tasks
+![My Tasks](images/vol_my_tasks.png)
+
+#### 📊 Volunteer Dashboard
+![Volunteer Dashboard](images/vol_dashboard.png)
+
+
+---
+
+### 🧑 Beneficiary View
+
+#### 📍 Nearby Donations / Location
+![Location](images/ben_location.png)
+
+#### 📦 Requests
+![Requests](images/ben_requests.png)
+
+#### 📊 Beneficiary Dashboard
+![Beneficiary Dashboard](images/beneficiary_dashboard.png)
+
+#### 📦 Donations Page
+![Donations Page](images/ben_donations.png)
+
+
+---
+
+### 🔐 Authentication
+
+#### 🔑 Login Page
+![Login](images/login.png)
